@@ -7,6 +7,8 @@ upcoming_events:
 - start_date: '2026-12-06'
   location: Denver, CO
   name: Community Hook Pull
+- start_date: '2026-01-03'
+  location: Denver, CO
 past_events:
 - name: 2026 Denver Suscon
   page: suscon/2026/index.md
