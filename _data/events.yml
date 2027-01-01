@@ -15,6 +15,11 @@ upcoming_events:
   location: Denver, CO
 - start_date: '2027-05-02'
   location: Denver, CO
+- start_date: '2027-10-15'
+  end_date: '2027-10-18'
+  location: Denver, CO
+  name: 2027 Denver Suscon
+  page: suscon/2027/index.md
 past_events:
 - name: 2026 Denver Suscon
   page: suscon/2026/index.md
